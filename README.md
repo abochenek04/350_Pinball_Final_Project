@@ -1,18 +1,7 @@
-# 350 Final Projectreal
+# ECE 350 Pinball Machine
 
+My project partner and I built a playable tabletop pinball machine at Duke. I designed the five-stage pipelined CPU in Verilog and wrote the assembly for gameplay and scoring. The processor reads the machine’s sensors through register-mapped I/O.
 
+![Finished tabletop pinball machine](Pinball.PNG)
 
-## Getting started
-
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
-
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
-
-## Authors and acknowledgment
-We would like to acklogdlge Dr. John Board Jr. for his teaching of digitial systems, which made thisWe would also like to ackjolldge all ECE 350 TAs, espcially Satvik Matta, Arnav Nanda, and Arron Bullock, for their continued support for this project.
-
-## License
-For open source projects, say how it is licensed.
-
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+[See the gameplay assembly](gameplay.s).
